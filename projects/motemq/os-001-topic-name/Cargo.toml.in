@@ -1,0 +1,17 @@
+[package]
+name = "os001-topic-probe"
+version = "0.1.0"
+edition = "2024"
+publish = false
+autotests = false
+
+[lib]
+name = "mqtt_protocol"
+path = "lib.rs"
+
+[[test]]
+name = "os001"
+path = "os001.rs"
+
+[dependencies]
+tokio = { version = "=1.54.1", features = ["rt", "macros", "io-util"] }
