@@ -1,6 +1,6 @@
 # 📦 开源工坊 · 沐宸AI
 
-[沐宸AI 技术网站](https://mcai-labs.github.io/) · [开源工坊专栏](https://mcai-labs.github.io/open-source-lab/) · [在线阅读 OS-001](https://mcai-labs.github.io/open-source-lab/os-001/)
+[沐宸AI 技术网站](https://www.mcai-labs.com/) · [开源工坊专栏](https://www.mcai-labs.com/open-source-lab/) · [在线阅读 OS-001](https://www.mcai-labs.com/open-source-lab/os-001/)
 
 从一个具体问题读开源项目。先固定版本，找到关键函数，再用边界条件检查自己的理解。产品源码由原仓库维护。
 
