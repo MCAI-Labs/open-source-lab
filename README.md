@@ -4,6 +4,8 @@
 
 从一个具体问题读开源项目。先固定版本，找到关键函数，再用边界条件检查自己的理解。产品源码由原仓库维护。
 
+**创刊篇 · [OS-000　干了15年研发，我决定重新学写代码](essays/os-000-opening/)** · [网站阅读](https://www.mcai-labs.com/open-source-lab/os-000/)
+
 **第一课 · [OS-001　MoteMQ 怎样判断一个主题名能不能用？](projects/motemq/os-001-topic-name/)**
 
 从一条边界条件读到实现、调用点和回归测试。
