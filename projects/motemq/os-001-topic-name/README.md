@@ -2,9 +2,15 @@
 
 皮哥 · 沐宸AI · 开源工坊 / Rust 与 MQTT
 
-**摘要**　这个版本的 MoteMQ 要求具体主题名非空，最多 512 个 UTF-8 字节，并排除 `+`、`#` 和空字符。为什么空主题仍有机会通过报文解析？从函数走到调用点，用 4 个 MQTT 5 报文看主题别名怎样改变结果。
+**摘要**　MQTT Topic 可以写 +、# 或空字符串吗？本文用 MoteMQ 的固定版本区分发布主题名、订阅过滤器和 MQTT 5 主题别名，复跑 UTF-8 字节边界和 Topic Name Invalid（0x90）报文解析用例。
 
 **English summary**　This MoteMQ revision limits concrete topic names to 512 UTF-8 bytes. Its MQTT 5 parser can also decode an empty topic field when a Topic Alias is present. Six Rust tests check the validator and packet parser independently of broker routing or delivery.
+
+## MQTT Topic 出现 0x90，先查哪三处？
+
+- **发布主题名。** 先检查主题有没有误用 `+` 或 `#`，再检查 UTF-8 字节数和该 Broker 的实现上限。这版 MoteMQ 在主题校验失败时让解析器返回 `0x90`。
+- **订阅过滤器。** `room/+/temp` 用于匹配主题。过滤器的校验与发布主题名是两条路径，可用 [OS-002 的对照实验](https://www.mcai-labs.com/open-source-lab/os-002/)核对两者。
+- **MQTT 5 主题别名。** 主题字段为空时，检查报文中是否带有别名，再确认当前连接是否建立了对应映射。下面的实验只核验报文解析这一步。
 
 ## 01 · 同一个空字符串，为什么有两个答案？
 
