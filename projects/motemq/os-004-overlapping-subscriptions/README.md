@@ -8,6 +8,8 @@
 
 前置课 · [OS-003](https://www.mcai-labs.com/open-source-lab/os-003/)
 
+**发布日期**　2026-12-22
+
 ## 两条订阅，一位候选
 
 客户端 `a` 同时订阅 `sensor/room1/temp` 和 `sensor/+/temp`。客户端 `b` 订阅 `sensor/#`。查询 `sensor/room1/temp` 时，`a` 在普通候选集合只出现一次。这个去重发生在查询阶段，树的两个不同节点仍各自保留它的订阅。

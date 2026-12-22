@@ -8,6 +8,8 @@
 
 前置课 · [RS-005](https://www.mcai-labs.com/rust-course/rs-005/)、[RS-008](https://www.mcai-labs.com/rust-course/rs-008/)
 
+**发布日期**　2026-12-22
+
 ## 先让一串参数变成一个动作
 
 在终端输入 `rgf workflow recommend --input task.json` 后，`clap` 先解释参数。外层命令是 `Commands::Workflow`，内层是 `WorkflowCommand::Recommend`。输入路径是必填的 `String`，离线对照结果路径可以省略，`--live` 仅当显式提供才启用。解析成功后，分派层将字段原样交给 `recommend::handle`。

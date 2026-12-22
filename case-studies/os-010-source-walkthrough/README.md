@@ -8,6 +8,8 @@
 
 前置课 · [OS-007](https://www.mcai-labs.com/open-source-lab/os-007/)、[OS-008](https://www.mcai-labs.com/open-source-lab/os-008/)、[OS-009](https://www.mcai-labs.com/open-source-lab/os-009/)
 
+**发布日期**　2026-12-22
+
 ## 从一句可以被推翻的判断开始
 
 「MoteFrame 支持局部刷新」范围太大，读者很难复核。可以从已跑过的案例提炼成一句具体判断。「在 8×6 测试画布中，把坐标 `(1, 2)` 的 6×2 红块缩成 2×2，`damage_cooperative` 返回 `Rect::new(3, 2, 4, 2)`。」边界、输入和输出写在同一句里，知道源码版本之后，读者就能直接检查。

@@ -8,6 +8,8 @@
 
 前置课 · [OS-001](https://www.mcai-labs.com/open-source-lab/os-001/)、[RS-005](https://www.mcai-labs.com/rust-course/rs-005/)
 
+**发布日期**　2026-12-22
+
 ## 从响应字符串反向追到挂载位置
 
 看到 `health()` 返回 `"ok"`，我们只知道这个函数的结果。还要确认 `GET /health` 真的被挂到了应用路由里。WearBase 的入口先通过 `app::configure` 创建应用构建器，应用把路由登记交给 `routes::register`。后者将这个请求直接交给 `operations::health`。
